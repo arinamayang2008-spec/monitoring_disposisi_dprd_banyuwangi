@@ -2,7 +2,7 @@
 const KEY = "dprdSuratMasukData";
 
 if (sessionStorage.getItem("dprdLogin") !== "yes") {
-    window.location.href = "login.html";
+    window.location.href = "index.html";
 }
 
 const role = sessionStorage.getItem("dprdRole") || "user";
@@ -24,7 +24,7 @@ function saveData() {
 function logout() {
     sessionStorage.removeItem("dprdLogin");
     sessionStorage.removeItem("dprdRole");
-    window.location.href = "login.html";
+    window.location.href = "index.html";
 }
 
 function esc(value = "") {

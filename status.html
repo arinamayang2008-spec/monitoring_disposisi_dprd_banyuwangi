@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Status Tindak Lanjut - Monitoring Disposisi Surat</title><link rel="stylesheet" href="style.css"></head><body>
+<aside class="sidebar">
+<div class="sidebar-brand"><div class="brand-mark small">DPRD</div><div><strong>MONITORING SURAT</strong><span>Sekretariat DPRD</span></div></div>
+<p class="nav-label">MENU UTAMA</p><nav class="nav-menu"><a class="nav-link " href="beranda.html">Beranda</a>
+<a class="nav-link " href="surat.html">Data Surat Masuk</a>
+<a class="nav-link " href="disposisi.html">Disposisi Surat</a>
+<a class="nav-link active" href="status.html">Status Tindak Lanjut</a>
+<a class="nav-link " href="laporan.html">Laporan & Arsip</a>
+<a class="nav-link " href="cetak.html">Cetak Surat</a></nav>
+<div class="sidebar-bottom"><a class="logout-btn" href="#" onclick="logout();return false;">Keluar</a></div>
+</aside>
+<main class="main-area"><header class="topbar"><div><h3>Sistem Monitoring Disposisi Surat</h3><p>Sekretariat DPRD Kabupaten Banyuwangi</p></div></header>
+<section class="page-heading"><div><p class="eyebrow">PEMANTAUAN PROSES</p><h1>Status Tindak Lanjut</h1><p class="muted">Pantau perkembangan tindak lanjut setiap surat.</p></div></section>
+<section class="content-card"><h2>Daftar Status Surat</h2><div id="statusRoleInfo" class="role-note"></div>
+<div class="toolbar"><input type="search" id="searchStatus" placeholder="Cari nomor surat atau perihal..."><select id="filterStatus"><option value="">Semua Status</option><option>Menunggu</option><option>Diproses</option><option>Selesai</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>No</th><th>Nomor Surat</th><th>Perihal</th><th>Penanggung Jawab</th><th>Status</th><th>Ubah Status</th></tr></thead><tbody id="statusRows"></tbody></table></div><div class="empty" id="emptyStatus">Belum ada data tindak lanjut.</div></section>
+<footer class="footer">Sistem Monitoring Disposisi Surat Masuk<br>Sekretariat DPRD Kabupaten Banyuwangi</footer></main>
+<div id="toast" class="toast"></div><script src="app.js"></script></body></html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda - Monitoring Disposisi Surat</title><link rel="stylesheet" href="style.css"></head><body>
+<aside class="sidebar">
+<div class="sidebar-brand"><div class="brand-mark small">DPRD</div><div><strong>MONITORING SURAT</strong><span>Sekretariat DPRD</span></div></div>
+<p class="nav-label">MENU UTAMA</p><nav class="nav-menu"><a class="nav-link active" href="beranda.html">Beranda</a>
+<a class="nav-link " href="surat.html">Data Surat Masuk</a>
+<a class="nav-link " href="disposisi.html">Disposisi Surat</a>
+<a class="nav-link " href="status.html">Status Tindak Lanjut</a>
+<a class="nav-link " href="laporan.html">Laporan & Arsip</a>
+<a class="nav-link " href="cetak.html">Cetak Surat</a></nav>
+<div class="sidebar-bottom"><a class="logout-btn" href="#" onclick="logout();return false;">Keluar</a></div>
+</aside>
+<main class="main-area"><header class="topbar"><div><h3>Sistem Monitoring Disposisi Surat</h3><p>Sekretariat DPRD Kabupaten Banyuwangi</p></div></header>
+<section class="home-welcome"><div class="welcome-content"><p class="welcome-label">SISTEM INFORMASI DIGITAL</p>
+<h1>Selamat Datang di<br>Sistem Monitoring Disposisi Surat</h1>
+<p>Sistem ini digunakan untuk membantu pengelolaan, pemantauan, dan tindak lanjut surat masuk secara lebih terstruktur dan efisien.</p>
+<a href="surat.html" class="welcome-button">Kelola Surat Masuk</a></div><div class="welcome-decoration"><div class="document-icon"><span>01</span><div></div><div></div><div></div><div></div></div></div></section>
+<section class="home-section"><div class="section-heading"><div><p class="eyebrow">INFORMASI SISTEM</p><h2>Ringkasan Surat</h2></div><span id="homeDate"></span></div>
+<div class="stats-grid"><div class="stat-card"><span>Total Surat Masuk</span><strong id="homeTotal">0</strong><small>Seluruh surat yang tercatat</small></div>
+<div class="stat-card"><span>Menunggu</span><strong id="homeWaiting">0</strong><small>Belum ditindaklanjuti</small></div>
+<div class="stat-card"><span>Diproses</span><strong id="homeProcessing">0</strong><small>Sedang dalam proses</small></div>
+<div class="stat-card"><span>Selesai</span><strong id="homeDone">0</strong><small>Sudah ditindaklanjuti</small></div></div></section>
+<section class="home-section"><div class="section-heading"><div><p class="eyebrow">NAVIGASI</p><h2>Akses Menu</h2></div></div>
+<div class="quick-menu">
+<a href="surat.html" class="quick-card"><div class="quick-number">01</div><h3>Data Surat Masuk</h3><p>Tambah, lihat, ubah, dan kelola data surat masuk.</p><span>Buka halaman →</span></a>
+<a href="disposisi.html" class="quick-card"><div class="quick-number">02</div><h3>Disposisi Surat</h3><p>Melihat arahan pimpinan dan tujuan disposisi surat.</p><span>Buka halaman →</span></a>
+<a href="status.html" class="quick-card"><div class="quick-number">03</div><h3>Status Tindak Lanjut</h3><p>Memantau perkembangan proses tindak lanjut surat.</p><span>Buka halaman →</span></a>
+<a href="laporan.html" class="quick-card"><div class="quick-number">04</div><h3>Laporan & Arsip</h3><p>Melihat rekapitulasi dan mencetak laporan surat.</p><span>Buka halaman →</span></a>
+<a href="cetak.html" class="quick-card"><div class="quick-number">05</div><h3>Cetak Surat</h3><p>Mencetak surat yang penerimaannya sudah dikonfirmasi.</p><span>Buka halaman →</span></a>
+</div></section>
+<section class="content-card"><div class="section-heading"><div><p class="eyebrow">DATA TERBARU</p><h2>Surat Masuk Terbaru</h2></div><a href="surat.html" class="home-more">Lihat semua →</a></div>
+<div class="table-wrap"><table><thead><tr><th>No</th><th>Nomor Surat</th><th>Pengirim</th><th>Perihal</th><th>Tanggal</th><th>Status</th></tr></thead><tbody id="homeRecentRows"></tbody></table></div><div class="empty" id="homeEmpty">Belum ada data surat masuk.</div></section>
+<footer class="footer">Sistem Monitoring Disposisi Surat Masuk<br>Sekretariat DPRD Kabupaten Banyuwangi</footer></main>
+<div id="toast" class="toast"></div><script src="app.js"></script></body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Surat Masuk - Monitoring Disposisi Surat</title><link rel="stylesheet" href="style.css"></head><body>
+<aside class="sidebar">
+<div class="sidebar-brand"><div class="brand-mark small">DPRD</div><div><strong>MONITORING SURAT</strong><span>Sekretariat DPRD</span></div></div>
+<p class="nav-label">MENU UTAMA</p><nav class="nav-menu"><a class="nav-link " href="beranda.html">Beranda</a>
+<a class="nav-link active" href="surat.html">Data Surat Masuk</a>
+<a class="nav-link " href="disposisi.html">Disposisi Surat</a>
+<a class="nav-link " href="status.html">Status Tindak Lanjut</a>
+<a class="nav-link " href="laporan.html">Laporan & Arsip</a>
+<a class="nav-link " href="cetak.html">Cetak Surat</a></nav>
+<div class="sidebar-bottom"><a class="logout-btn" href="#" onclick="logout();return false;">Keluar</a></div>
+</aside>
+<main class="main-area"><header class="topbar"><div><h3>Sistem Monitoring Disposisi Surat</h3><p>Sekretariat DPRD Kabupaten Banyuwangi</p></div></header>
+<section class="page-heading"><div><p class="eyebrow">PENGELOLAAN DATA</p><h1>Data Surat Masuk</h1><p class="muted">Tambah dan kelola data surat masuk.</p></div></section>
+<section class="content-card"><h2>Form Tambah Surat</h2><div id="roleInfo" class="role-note"></div>
+<form id="letterForm"><input type="hidden" id="editId"><div class="form-grid">
+<div class="form-group"><label>Nomor Surat</label><input type="text" id="number" required></div>
+<div class="form-group"><label>Tanggal Terima</label><input type="date" id="date" required></div>
+<div class="form-group"><label>Nama Pengirim</label><input type="text" id="sender" required></div>
+<div class="form-group"><label>Perihal</label><input type="text" id="subject" required></div>
+<div class="form-group"><label>Tujuan Disposisi</label><input type="text" id="recipient"></div>
+<div class="form-group"><label>Penanggung Jawab</label><input type="text" id="responsible"></div>
+<div class="form-group wide"><label>Arahan Disposisi</label><textarea id="instruction" rows="3"></textarea></div>
+<div class="form-group wide"><label>Arahan Ketua DPRD</label><textarea id="arahanKetua" rows="3"></textarea></div>
+<div class="form-group"><label>Penerimaan Ketua DPRD</label><select id="terimaKetua"><option value="Belum">Belum</option><option value="Sudah">Sudah</option></select></div>
+<div class="form-group wide"><label>Arahan Sekwan</label><textarea id="arahanSekwan" rows="3"></textarea></div>
+<div class="form-group"><label>Penerimaan Sekwan</label><select id="terimaSekwan"><option value="Belum">Belum</option><option value="Sudah">Sudah</option></select></div>
+<div class="form-group"><label>Status Tindak Lanjut</label><select id="status"><option>Menunggu</option><option>Diproses</option><option>Selesai</option></select><small class="form-note">Hanya admin yang dapat mengubah status.</small></div>
+</div><div class="form-actions"><button type="reset" class="btn secondary" id="resetForm">Bersihkan</button><button type="submit" class="btn primary">Simpan Surat</button></div></form></section>
+<section class="content-card"><h2>Daftar Surat Masuk</h2><div class="toolbar"><input type="search" id="searchLetters" placeholder="Cari nomor surat, pengirim, perihal..."></div>
+<div class="table-wrap"><table><thead><tr><th>No</th><th>Nomor Surat</th><th>Tanggal</th><th>Pengirim</th><th>Perihal</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="letterRows"></tbody></table></div><div class="empty" id="emptyLetters">Belum ada data surat.</div></section>
+<footer class="footer">Sistem Monitoring Disposisi Surat Masuk<br>Sekretariat DPRD Kabupaten Banyuwangi</footer></main>
+<div id="toast" class="toast"></div><script src="app.js"></script></body></html>

@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cetak Surat - Monitoring Disposisi Surat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-mark small">DPRD</div>
+            <div>
+                <strong>MONITORING SURAT</strong>
+                <span>Sekretariat DPRD</span>
+            </div>
+        </div>
+
+        <p class="nav-label">MENU UTAMA</p>
+
+        <nav class="nav-menu">
+            <a class="nav-link" href="beranda.html">Beranda</a>
+            <a class="nav-link" href="surat.html">Data Surat Masuk</a>
+            <a class="nav-link" href="disposisi.html">Disposisi Surat</a>
+            <a class="nav-link" href="status.html">Status Tindak Lanjut</a>
+            <a class="nav-link" href="laporan.html">Laporan & Arsip</a>
+            <a class="nav-link active" href="cetak.html">Cetak Surat</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a class="logout-btn" href="#" onclick="logout();return false;">
+                Keluar
+            </a>
+        </div>
+
+    </aside>
+
+    <main class="main-area">
+
+        <header class="topbar">
+            <div>
+                <h3>Sistem Monitoring Disposisi Surat</h3>
+                <p>Sekretariat DPRD Kabupaten Banyuwangi</p>
+            </div>
+        </header>
+
+        <section class="page-heading">
+            <div>
+                <h1>Cetak Lembar Disposisi</h1>
+                <p class="muted">
+                    Daftar surat yang sudah diterima Ketua DPRD dan Sekwan
+                    serta telah berstatus selesai.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-card">
+
+            <h2>Daftar Surat Siap Cetak</h2>
+
+            <div class="table-wrap">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nomor Surat</th>
+                            <th>Tanggal Terima</th>
+                            <th>Surat Dari</th>
+                            <th>Perihal</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cetakRows"></tbody>
+
+                </table>
+
+            </div>
+
+            <div id="emptyCetak" class="empty">
+                Belum ada surat yang memenuhi syarat untuk dicetak.
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            Sistem Monitoring Disposisi Surat Masuk<br>
+            Sekretariat DPRD Kabupaten Banyuwangi
+        </footer>
+
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+
+    <script>
+        renderCetak();
+    </script>
+
+</body>
+</html>

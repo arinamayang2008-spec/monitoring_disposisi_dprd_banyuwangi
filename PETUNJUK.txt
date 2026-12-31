@@ -1,0 +1,33 @@
+SISTEM MONITORING DISPOSISI SURAT MASUK - DPRD BANYUWANGI
+
+ISI FOLDER
+- login.html / login.js : halaman login
+- beranda.html : dashboard
+- surat.html : input dan daftar surat masuk
+- disposisi.html : daftar arahan disposisi
+- status.html : status tindak lanjut
+- laporan.html : laporan dan arsip
+- cetak.html : daftar surat siap cetak
+- app.js : pengolahan data
+- style.css : tampilan
+
+CARA MENJALANKAN
+1. Salin seluruh isi folder ini ke folder project di htdocs jika menggunakan XAMPP.
+2. Jalankan Apache dari XAMPP.
+3. Buka http://localhost/nama-folder/login.html
+   (ganti nama-folder sesuai nama folder project).
+4. Akun demo:
+   Admin: admin / admin123
+   User : user / user123
+
+HAK AKSES
+- Admin dapat menambah, mengubah, menghapus data dan mengubah status.
+- User dapat menambah dan mengubah rincian surat, tetapi tidak dapat menghapus atau mengubah status.
+- Surat siap dicetak jika Penerimaan Ketua DPRD dan Penerimaan Sekwan sama-sama bernilai Sudah.
+
+CATATAN PENTING
+Versi ini masih menggunakan localStorage browser, belum menggunakan database.
+Data hanya tersimpan pada browser/perangkat yang digunakan dan tidak otomatis tersinkron
+ke komputer lain. Pembatasan role pada JavaScript ini hanya untuk demonstrasi/proyek
+pembelajaran, bukan pengamanan resmi. Untuk pemakaian bersama di kantor diperlukan
+PHP + MySQL dan pemeriksaan hak akses di sisi server.

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laporan & Arsip - Monitoring Disposisi Surat</title><link rel="stylesheet" href="style.css"></head><body>
+<aside class="sidebar">
+<div class="sidebar-brand"><div class="brand-mark small">DPRD</div><div><strong>MONITORING SURAT</strong><span>Sekretariat DPRD</span></div></div>
+<p class="nav-label">MENU UTAMA</p><nav class="nav-menu"><a class="nav-link " href="beranda.html">Beranda</a>
+<a class="nav-link " href="surat.html">Data Surat Masuk</a>
+<a class="nav-link " href="disposisi.html">Disposisi Surat</a>
+<a class="nav-link " href="status.html">Status Tindak Lanjut</a>
+<a class="nav-link active" href="laporan.html">Laporan & Arsip</a>
+<a class="nav-link " href="cetak.html">Cetak Surat</a></nav>
+<div class="sidebar-bottom"><a class="logout-btn" href="#" onclick="logout();return false;">Keluar</a></div>
+</aside>
+<main class="main-area"><header class="topbar"><div><h3>Sistem Monitoring Disposisi Surat</h3><p>Sekretariat DPRD Kabupaten Banyuwangi</p></div></header>
+<section class="page-heading"><div><p class="eyebrow">DOKUMENTASI</p><h1>Laporan & Arsip</h1><p class="muted">Rekapitulasi seluruh data surat masuk.</p></div><button class="btn primary" onclick="window.print()">Cetak Laporan</button></section>
+<section class="stats-grid" style="grid-template-columns:repeat(3,1fr)"><div class="stat-card"><span>Total Arsip</span><strong id="reportTotal">0</strong></div><div class="stat-card"><span>Surat Selesai</span><strong id="reportDone">0</strong></div><div class="stat-card"><span>Perlu Tindak Lanjut</span><strong id="reportPending">0</strong></div></section>
+<section class="content-card"><h2>Arsip Seluruh Surat</h2><div class="table-wrap"><table><thead><tr><th>No</th><th>Nomor Surat</th><th>Tanggal</th><th>Pengirim</th><th>Perihal</th><th>Status</th></tr></thead><tbody id="archiveRows"></tbody></table></div><div class="empty" id="emptyArchive">Belum ada arsip surat.</div></section>
+<footer class="footer">Sistem Monitoring Disposisi Surat Masuk<br>Sekretariat DPRD Kabupaten Banyuwangi</footer></main>
+<div id="toast" class="toast"></div><script src="app.js"></script></body></html>

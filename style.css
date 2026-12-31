@@ -1,0 +1,755 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4f8;
+    color: #1e2d42;
+    font-size: 14px;
+}
+
+:root {
+    --navy: #142b49;
+    --blue: #438bd0;
+    --muted: #778394;
+}
+
+/* LOGIN */
+
+.login-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #eaf2f9, #f7f9fc);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    border-radius: 20px;
+    padding: 38px;
+    box-shadow: 0 10px 35px #18314d20;
+}
+
+.brand-mark {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: white;
+    border-radius: 15px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.brand-mark.small {
+    width: 42px;
+    height: 42px;
+    font-size: 11px;
+    margin: 0;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.login-card h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.muted {
+    color: var(--muted);
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+.login-card form {
+    display: grid;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+label {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce4eb;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--blue);
+}
+
+.btn {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--blue);
+    color: white;
+}
+
+.primary:hover {
+    background: #3178bd;
+}
+
+.secondary {
+    background: #edf1f5;
+    color: #46566a;
+}
+
+.full {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.demo-info {
+    background: #f3f7fb;
+    padding: 12px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 11px;
+    border-radius: 8px;
+}
+
+.error-message {
+    color: red;
+    font-size: 12px;
+}
+
+/* BERANDA */
+
+
+/* =================================
+   HALAMAN BERANDA
+================================= */
+
+.home-welcome {
+    background: linear-gradient(115deg, #142b49, #244d76);
+    border-radius: 15px;
+    padding: 35px;
+    min-height: 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.welcome-content {
+    max-width: 600px;
+}
+
+.welcome-label {
+    color: #a9c9e8;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 13px;
+}
+
+.welcome-content h1 {
+    font-size: 27px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.welcome-content p:not(.welcome-label) {
+    color: #d1deeb;
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 510px;
+    margin-bottom: 20px;
+}
+
+.welcome-button {
+    display: inline-block;
+    text-decoration: none;
+    color: #183653;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.welcome-button:hover {
+    background: #dceafa;
+}
+
+/* DEKORASI DOKUMEN */
+
+.welcome-decoration {
+    width: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.document-icon {
+    width: 115px;
+    height: 145px;
+    background: #ffffff16;
+    border: 1px solid #ffffff35;
+    border-radius: 12px;
+    padding: 20px;
+    transform: rotate(7deg);
+}
+
+.document-icon span {
+    display: block;
+    font-size: 23px;
+    font-weight: bold;
+    color: #a9c9e8;
+    margin-bottom: 20px;
+}
+
+.document-icon div {
+    height: 5px;
+    background: #ffffff70;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.document-icon div:last-child {
+    width: 60%;
+}
+
+/* BAGIAN INFORMASI */
+
+.home-section {
+    margin-bottom: 30px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+    gap: 10px;
+}
+
+.section-heading h2 {
+    color: #1e2d42;
+    font-size: 17px;
+}
+
+.section-heading > span {
+    color: #7b8999;
+    font-size: 11px;
+}
+
+/* MENU CEPAT */
+
+.quick-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.quick-card {
+    display: block;
+    text-decoration: none;
+    background: white;
+    padding: 20px;
+    border: 1px solid #e5ebf1;
+    border-radius: 12px;
+    transition: 0.25s;
+    min-height: 175px;
+}
+
+.quick-card:hover {
+    transform: translateY(-4px);
+    border-color: #9fc2e5;
+    box-shadow: 0 8px 20px #18314d12;
+}
+
+.quick-number {
+    color: #438bd0;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.quick-card h3 {
+    color: #1e2d42;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.quick-card p {
+    color: #7d8996;
+    font-size: 11px;
+    line-height: 1.7;
+    min-height: 40px;
+}
+
+.quick-card > span {
+    display: inline-block;
+    color: #438bd0;
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* LINK LAINNYA */
+
+.home-more {
+    color: #438bd0;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.home-more:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER BERANDA */
+
+.home-footer {
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 15px;
+    border-top: 1px solid #e1e8ee;
+    color: #718095;
+}
+
+.home-footer p {
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.home-footer span {
+    font-size: 10px;
+}
+
+/* RESPONSIVE BERANDA */
+
+@media (max-width: 1100px) {
+    .quick-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .home-welcome {
+        padding: 25px;
+    }
+
+    .welcome-decoration {
+        display: none;
+    }
+
+    .welcome-content h1 {
+        font-size: 22px;
+    }
+
+    .quick-menu {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .quick-menu {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 245px;
+    background: var(--navy);
+    color: white;
+    padding: 22px 16px;
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.sidebar-brand strong {
+    display: block;
+    font-size: 10px;
+}
+
+.sidebar-brand span {
+    display: block;
+    font-size: 10px;
+    color: #aab9ca;
+    margin-top: 5px;
+}
+
+.nav-label {
+    font-size: 10px;
+    color: #91a5bb;
+    margin: 25px 10px 12px;
+}
+
+.nav-menu {
+    display: grid;
+    gap: 6px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #c3d0de;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #25466c;
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #ffffff20;
+    padding-top: 15px;
+    font-size: 12px;
+}
+
+.logout-btn {
+    display: block;
+    color: #d0dbe6;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+/* KONTEN UTAMA */
+
+.main-area {
+    margin-left: 245px;
+    min-height: 100vh;
+    padding: 0 30px 20px;
+}
+
+.topbar {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e1e8ee;
+    margin-bottom: 27px;
+}
+
+.topbar h3 {
+    font-size: 13px;
+}
+
+.topbar p {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 23px;
+    gap: 15px;
+}
+
+.page-heading h1 {
+    font-size: 25px;
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+/* DASHBOARD */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e7edf2;
+    border-radius: 13px;
+    padding: 20px;
+    box-shadow: 0 5px 20px #19304b0b;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 24px;
+    color: var(--navy);
+    margin: 8px 0;
+}
+
+/* KARTU DAN TABEL */
+
+.content-card {
+    background: white;
+    border: 1px solid #e7edf2;
+    border-radius: 13px;
+    padding: 21px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px #19304b0b;
+}
+
+.content-card h2 {
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 650px;
+}
+
+th {
+    background: #f7f9fb;
+    color: #718095;
+    text-align: left;
+    font-size: 10px;
+    padding: 13px 11px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 13px 11px;
+    border-bottom: 1px solid #edf1f4;
+    font-size: 11px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #fff4df;
+    color: #b57c1b;
+    font-size: 10px;
+}
+
+.badge.Diproses {
+    background: #eee9fb;
+    color: #7758b4;
+}
+
+.badge.Selesai {
+    background: #e6f5ec;
+    color: #32875b;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: #8995a3;
+    font-size: 11px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.toolbar input {
+    max-width: 430px;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+.small-btn {
+    border: 1px solid #e3e9ef;
+    background: white;
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* FORM SURAT */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-group {
+    display: grid;
+    gap: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    font-size: 12px;
+}
+
+.wide {
+    grid-column: 1 / -1;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.footer {
+    text-align: center;
+    color: #9aa5b1;
+    font-size: 10px;
+    padding: 20px;
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #183b60;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    display: none;
+}
+
+.toast.show {
+    display: block;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    .main-area {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .nav-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-label,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wide {
+        grid-column: auto;
+    }
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 450px) {
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+}
+
+
+/* TAMBAHAN FORM DAN ROLE */
+.form-note { color: #778394; font-size: 11px; line-height: 1.6; }
+.role-note { background:#f3f7fb; border-left:3px solid #438bd0; padding:11px 13px; border-radius:6px; margin-bottom:15px; font-size:11px; color:#53657a; }
+.small-btn.danger { color:#a33; border-color:#e8caca; }
+.small-btn:disabled, select:disabled { opacity:.65; cursor:not-allowed; }
+textarea { resize:vertical; min-height:80px; }
+.nav-menu { max-height:65vh; overflow-y:auto; }
+
+/* CETAK LAPORAN */
+
+@media print {
+    .sidebar,
+    .topbar,
+    .page-heading button,
+    .footer {
+        display: none !important;
+    }
+
+    .main-area {
+        margin: 0;
+        padding: 0;
+    }
+
+    .content-card {
+        box-shadow: none;
+    }
+}
